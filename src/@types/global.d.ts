@@ -7,8 +7,4 @@ declare global {
     export interface ComponentWithChildren<T = ReactNode> {
         children?: T;
     }
-
-    export interface ComponentWithRef<T = unknown> {
-        ref?: MutableRefObject<T>;
-    }
 }

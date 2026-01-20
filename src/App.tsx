@@ -1,17 +1,17 @@
 import {AppRoutes} from 'routes';
 import {BrowserRouter as Router} from 'react-router-dom';
-import { ToDoListDataProvider } from "./providers/ToDoListDataProvider";
+import { GridProvider } from "./providers/GridProvider";
 import './App.css';
 
 const App = () => {
   return (
-    <ToDoListDataProvider>
+    <GridProvider>
       <Router>
         <div className="App">
           <AppRoutes />
         </div>
       </Router>
-    </ToDoListDataProvider>
+    </GridProvider>
   );
 };
 

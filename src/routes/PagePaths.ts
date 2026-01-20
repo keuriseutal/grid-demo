@@ -1,5 +1,5 @@
 export enum PagePaths {
-  Welcome = 'welcome',
+  Home = 'home',
   PageNotFound = '/404',
   ToDoList = 'todo-list',
 }
